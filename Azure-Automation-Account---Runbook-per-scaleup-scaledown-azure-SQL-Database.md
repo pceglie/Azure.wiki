@@ -45,3 +45,8 @@ Set-AzSqlDatabase -ResourceGroupName $resourceGroupName `
 
 Write-Output "COMPLETATO Scale up per il database $databaseName"
 ```
+
+Come puoi notare ci sono 4 parametri che permettono di impostare il server, il database e il livello di servizio sul quale agire
+
+4. Imposta gli SCHEDULES a livello di Automation Account e ricordati di attivarli
+![image](https://github.com/user-attachments/assets/a1052641-fd4f-40c6-995e-594e0f6b7f66)
