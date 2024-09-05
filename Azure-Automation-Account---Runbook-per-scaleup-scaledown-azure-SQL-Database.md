@@ -48,5 +48,8 @@ Write-Output "COMPLETATO Scale up per il database $databaseName"
 
 Come puoi notare ci sono 4 parametri che permettono di impostare il server, il database e il livello di servizio sul quale agire
 
-4. Imposta gli SCHEDULES a livello di Automation Account e ricordati di attivarli
+4. Imposta gli SCHEDULES a livello di Automation Account e ricordati di attivarli. 
 ![image](https://github.com/user-attachments/assets/a1052641-fd4f-40c6-995e-594e0f6b7f66)
+
+Quando vai a configurare gli SCHEDULES dovrai anche compilare i parametri richiesti
+![image](https://github.com/user-attachments/assets/74757862-f520-422e-a280-c1b434739b1d)
